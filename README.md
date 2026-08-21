@@ -1,68 +1,94 @@
 <div id="header" align="center">
-  <h1>
-    <b>
-      <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=2000&pause=1000&color=30A3DC&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Divayang;Imagine+%7C+Learn+%7C+Code;" alt="Typing Animation" />
-    </b>
-  </h1>
-  <div>
-    <img src="https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/22b22287602523.5dbd29081561d.gif" width="100%"/>
-  </div>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=2500&pause=900&color=30A3DC&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Divayang.;Founder+%26+CEO+%40+Runiverse.;Ship+%3E+Talk." alt="Typing Animation" />
 </div>
 
-
-## About Me
-
-- Currently exploring **AI/ML architectures**.
-- Building **Runiverse**, a gamified fitness application.
-- Proficient in **C++** and competitive programming.
-- Ask me about **React Native, MERN Stack, Three.js, and System Design**.
-- Fun Fact: I turn bugs into features faster than Git can commit.
+<!-- BANNER SLOT: drop a Runiverse brand banner or promo strip here.
+     Your own product beats any stock GIF. Recommended: a wide brand shot or territory-map visual.
+<div align="center">
+  <img src="YOUR_BANNER_URL" width="100%" alt="Runiverse" />
+</div>
+-->
 
 <p align="center">
   <a href="https://www.linkedin.com/in/divayangsiddhapura/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/Divayang-2006" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://x.com/_Imagine_X_" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X" />
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
   </a>
   <a href="https://www.instagram.com/_div_18_/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="mailto:divayangofficial@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
 ---
 
-## Tech Stack
+## The Brand
 
-![C++](https://img.shields.io/badge/-C++-%2300599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-%233670A0?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-%23323330?style=flat-square&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/-TypeScript-%23007ACC?style=flat-square&logo=typescript&logoColor=white)
+Most founders my age are building side projects. I'm building a **brand**.
 
-![React Native](https://img.shields.io/badge/-React_Native-%2320232a?style=flat-square&logo=react&logoColor=%2361DAFB)
-![Expo](https://img.shields.io/badge/-Expo-000020?style=flat-square&logo=expo&logoColor=white)
-![React](https://img.shields.io/badge/-React-%2320232a?style=flat-square&logo=react&logoColor=%2361DAFB)
-![Next.js](https://img.shields.io/badge/-Next.js-black?style=flat-square&logo=next.js&logoColor=white)
-![Three.js](https://img.shields.io/badge/-Three.js-black?style=flat-square&logo=three.js&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/-TailwindCSS-%2338B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+**[Runiverse](https://runiverse.fit)** <!-- STORE LINKS: [Play Store](URL) · [App Store](URL) --> is where fitness meets serious engineering — live on both the Play Store and the App Store, with **5K+ users** turning their daily runs into something they own. Not an experiment. Not a portfolio piece. A product with a name people recognize, a team of five behind it, and a roadmap I answer for as founder & CEO.
 
-![Node.js](https://img.shields.io/badge/-Node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/-Express.js-%23404d59?style=flat-square&logo=express&logoColor=%2361DAFB)
-![MongoDB](https://img.shields.io/badge/-MongoDB-%234ea94b?style=flat-square&logo=mongodb&logoColor=white)
-![Appwrite](https://img.shields.io/badge/-Appwrite-F02E65?style=flat-square&logo=appwrite&logoColor=white)
+The engineering underneath is where I flex:
 
-![Git](https://img.shields.io/badge/-Git-%23F05032?style=flat-square&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+- **Ported the entire app to iOS solo.** One codebase, two stores, zero rewrite drama.
+- **Rebuilt our geospatial engine (UNI-X) from the ground up.** Map rendering went from *"go make chai"* (5–6 seconds) to *"already done"* (300–650ms).
+- **Built the territory system on Uber's H3 hexagonal grid** — real-time GPS, real-time claims, engineered to hold up at scale.
 
+Brand on the outside. Systems depth on the inside. That's the whole thesis.
 
 ---
 
-## My Coding Stats
+## Side Quests
 
-<a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=Divayang-2006&theme=dark" alt="GitHub Streak" /></a>
+**Div-AI** — a personal AI assistant that lives entirely on my own machine. No cloud, no API keys, no *"your data may be used to improve our services."* It remembers conversations, searches the web, reads my calendar, and texts me on Telegram — all locally, because my personal data has trust issues.
 
-[![](https://img.shields.io/badge/-LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/Imagine_X/)
-[![](https://img.shields.io/badge/-Codeforces-1F8ACB?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Divayang2006)
+---
+
+## Receipts
+
+- 🏆 **Finalist out of 26,000+ applicants** — Ideathon, Cerebro 2024–25
+- 🎤 **Pitch stage at VibeCon Hackathon** — presented Runiverse's architecture and vision to the judges
+- 🛰️ **Built a satellite-imagery change-detection system** at Tic Tech Toe '26 — spotting how Earth changes from orbit
+- 🍂 **Hacktoberfest 2024 Super Contributor** — shipped open-source PRs across multiple orgs
+- ⚔️ **Competitive programmer** — I fight the algorithm gods on weekends and mostly survive
+
+---
+
+## The Arsenal
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,express,postgres,mongodb,python,cpp,firebase,tailwind,threejs,git,postman&perline=7" alt="Tech Stack" />
+</div>
+
+<p align="center">
+  <b>The specialist kit:</b> Expo · Mapbox · Uber H3 · Zustand · Reanimated · LangChain · LangGraph · Ollama · ChromaDB
+</p>
+
+---
+
+## The Numbers
+
+<div align="center">
+
+[![My GitHub Stats](https://awesome-github-stats.azurewebsites.net/user-stats/Divayang-2006)](https://git.io/awesome-stats-card)
+
+[![LeetCode](https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/Imagine_X/)
+[![Codeforces](https://img.shields.io/badge/-Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Divayang2006)
+
+</div>
+
+---
+
+## Say Hi
+
+Building something in fitness tech, maps, consumer brands, or AI? Want to compare notes on shipping as a student founder? Or just here to argue about state management?
+
+**My DMs are open.** I respond faster than my engine renders hexagons — and that's now under 650ms.
+
+<div align="center">
+  <i>My "it works on my machine" era ended the day it had to work on 5,000+ phones.</i>
+</div>
